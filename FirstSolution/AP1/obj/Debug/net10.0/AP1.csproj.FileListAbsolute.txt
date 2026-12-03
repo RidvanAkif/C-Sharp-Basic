@@ -1,0 +1,14 @@
+C:\Users\efeer\Documents\C# Projeleri\FirstSolution\AP1\bin\Debug\net10.0\AP1.exe
+C:\Users\efeer\Documents\C# Projeleri\FirstSolution\AP1\bin\Debug\net10.0\AP1.deps.json
+C:\Users\efeer\Documents\C# Projeleri\FirstSolution\AP1\bin\Debug\net10.0\AP1.runtimeconfig.json
+C:\Users\efeer\Documents\C# Projeleri\FirstSolution\AP1\bin\Debug\net10.0\AP1.dll
+C:\Users\efeer\Documents\C# Projeleri\FirstSolution\AP1\bin\Debug\net10.0\AP1.pdb
+C:\Users\efeer\Documents\C# Projeleri\FirstSolution\AP1\obj\Debug\net10.0\AP1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\efeer\Documents\C# Projeleri\FirstSolution\AP1\obj\Debug\net10.0\AP1.AssemblyInfoInputs.cache
+C:\Users\efeer\Documents\C# Projeleri\FirstSolution\AP1\obj\Debug\net10.0\AP1.AssemblyInfo.cs
+C:\Users\efeer\Documents\C# Projeleri\FirstSolution\AP1\obj\Debug\net10.0\AP1.csproj.CoreCompileInputs.cache
+C:\Users\efeer\Documents\C# Projeleri\FirstSolution\AP1\obj\Debug\net10.0\AP1.dll
+C:\Users\efeer\Documents\C# Projeleri\FirstSolution\AP1\obj\Debug\net10.0\refint\AP1.dll
+C:\Users\efeer\Documents\C# Projeleri\FirstSolution\AP1\obj\Debug\net10.0\AP1.pdb
+C:\Users\efeer\Documents\C# Projeleri\FirstSolution\AP1\obj\Debug\net10.0\AP1.genruntimeconfig.cache
+C:\Users\efeer\Documents\C# Projeleri\FirstSolution\AP1\obj\Debug\net10.0\ref\AP1.dll

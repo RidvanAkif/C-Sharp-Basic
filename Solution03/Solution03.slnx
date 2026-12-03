@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="AP10/AP10.csproj" />
+  <Project Path="AP11/AP11.csproj" />
+  <Project Path="AP12BoxingAndUnboxing/AP12BoxingAndUnboxing.csproj" />
+  <Project Path="Solution03/AP9.csproj" />
+</Solution>

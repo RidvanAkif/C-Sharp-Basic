@@ -1,0 +1,14 @@
+C:\Users\efeer\Documents\C# Projeleri\Solution6\AP21\bin\Debug\net10.0\AP21.exe
+C:\Users\efeer\Documents\C# Projeleri\Solution6\AP21\bin\Debug\net10.0\AP21.deps.json
+C:\Users\efeer\Documents\C# Projeleri\Solution6\AP21\bin\Debug\net10.0\AP21.runtimeconfig.json
+C:\Users\efeer\Documents\C# Projeleri\Solution6\AP21\bin\Debug\net10.0\AP21.dll
+C:\Users\efeer\Documents\C# Projeleri\Solution6\AP21\bin\Debug\net10.0\AP21.pdb
+C:\Users\efeer\Documents\C# Projeleri\Solution6\AP21\obj\Debug\net10.0\AP21.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\efeer\Documents\C# Projeleri\Solution6\AP21\obj\Debug\net10.0\AP21.AssemblyInfoInputs.cache
+C:\Users\efeer\Documents\C# Projeleri\Solution6\AP21\obj\Debug\net10.0\AP21.AssemblyInfo.cs
+C:\Users\efeer\Documents\C# Projeleri\Solution6\AP21\obj\Debug\net10.0\AP21.csproj.CoreCompileInputs.cache
+C:\Users\efeer\Documents\C# Projeleri\Solution6\AP21\obj\Debug\net10.0\AP21.dll
+C:\Users\efeer\Documents\C# Projeleri\Solution6\AP21\obj\Debug\net10.0\refint\AP21.dll
+C:\Users\efeer\Documents\C# Projeleri\Solution6\AP21\obj\Debug\net10.0\AP21.pdb
+C:\Users\efeer\Documents\C# Projeleri\Solution6\AP21\obj\Debug\net10.0\AP21.genruntimeconfig.cache
+C:\Users\efeer\Documents\C# Projeleri\Solution6\AP21\obj\Debug\net10.0\ref\AP21.dll

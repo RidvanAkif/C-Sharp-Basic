@@ -1,0 +1,68 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\efeer\\Documents\\C# Projeleri\\Solution05\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EC966AE1-A99D-484F-8500-D8E7953C616A}|AP18\\AP18.csproj|c:\\users\\efeer\\documents\\c# projeleri\\solution05\\ap18\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC966AE1-A99D-484F-8500-D8E7953C616A}|AP18\\AP18.csproj|solutionrelative:ap18\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0E93B7E-1820-4745-8A18-85A742101AC5}|AP17Fonksiyonlar\\AP17Fonksiyonlar.csproj|c:\\users\\efeer\\documents\\c# projeleri\\solution05\\ap17fonksiyonlar\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0E93B7E-1820-4745-8A18-85A742101AC5}|AP17Fonksiyonlar\\AP17Fonksiyonlar.csproj|solutionrelative:ap17fonksiyonlar\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 748,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\efeer\\Documents\\C# Projeleri\\Solution05\\AP18\\Program.cs",
+              "RelativeDocumentMoniker": "AP18\\Program.cs",
+              "ToolTip": "C:\\Users\\efeer\\Documents\\C# Projeleri\\Solution05\\AP18\\Program.cs*",
+              "RelativeToolTip": "AP18\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T12:17:01.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\efeer\\Documents\\C# Projeleri\\Solution05\\AP17Fonksiyonlar\\Program.cs",
+              "RelativeDocumentMoniker": "AP17Fonksiyonlar\\Program.cs",
+              "ToolTip": "C:\\Users\\efeer\\Documents\\C# Projeleri\\Solution05\\AP17Fonksiyonlar\\Program.cs",
+              "RelativeToolTip": "AP17Fonksiyonlar\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T12:06:11.444Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{2d7728c2-de0a-45b5-99aa-89b609dfde73}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+C:\Users\efeer\Documents\C# Projeleri\Solution2\AP5Degiskenler\bin\Debug\net10.0\AP5Degiskenler.exe
+C:\Users\efeer\Documents\C# Projeleri\Solution2\AP5Degiskenler\bin\Debug\net10.0\AP5Degiskenler.deps.json
+C:\Users\efeer\Documents\C# Projeleri\Solution2\AP5Degiskenler\bin\Debug\net10.0\AP5Degiskenler.runtimeconfig.json
+C:\Users\efeer\Documents\C# Projeleri\Solution2\AP5Degiskenler\bin\Debug\net10.0\AP5Degiskenler.dll
+C:\Users\efeer\Documents\C# Projeleri\Solution2\AP5Degiskenler\bin\Debug\net10.0\AP5Degiskenler.pdb
+C:\Users\efeer\Documents\C# Projeleri\Solution2\AP5Degiskenler\obj\Debug\net10.0\AP5Degiskenler.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\efeer\Documents\C# Projeleri\Solution2\AP5Degiskenler\obj\Debug\net10.0\AP5Degiskenler.AssemblyInfoInputs.cache
+C:\Users\efeer\Documents\C# Projeleri\Solution2\AP5Degiskenler\obj\Debug\net10.0\AP5Degiskenler.AssemblyInfo.cs
+C:\Users\efeer\Documents\C# Projeleri\Solution2\AP5Degiskenler\obj\Debug\net10.0\AP5Degiskenler.csproj.CoreCompileInputs.cache
+C:\Users\efeer\Documents\C# Projeleri\Solution2\AP5Degiskenler\obj\Debug\net10.0\AP5Degiskenler.dll
+C:\Users\efeer\Documents\C# Projeleri\Solution2\AP5Degiskenler\obj\Debug\net10.0\refint\AP5Degiskenler.dll
+C:\Users\efeer\Documents\C# Projeleri\Solution2\AP5Degiskenler\obj\Debug\net10.0\AP5Degiskenler.pdb
+C:\Users\efeer\Documents\C# Projeleri\Solution2\AP5Degiskenler\obj\Debug\net10.0\AP5Degiskenler.genruntimeconfig.cache
+C:\Users\efeer\Documents\C# Projeleri\Solution2\AP5Degiskenler\obj\Debug\net10.0\ref\AP5Degiskenler.dll

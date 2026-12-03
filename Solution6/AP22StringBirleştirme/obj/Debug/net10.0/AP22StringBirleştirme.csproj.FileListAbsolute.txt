@@ -1,0 +1,14 @@
+C:\Users\efeer\Documents\C# Projeleri\Solution6\AP22StringBirleştirme\bin\Debug\net10.0\AP22StringBirleştirme.exe
+C:\Users\efeer\Documents\C# Projeleri\Solution6\AP22StringBirleştirme\bin\Debug\net10.0\AP22StringBirleştirme.deps.json
+C:\Users\efeer\Documents\C# Projeleri\Solution6\AP22StringBirleştirme\bin\Debug\net10.0\AP22StringBirleştirme.runtimeconfig.json
+C:\Users\efeer\Documents\C# Projeleri\Solution6\AP22StringBirleştirme\bin\Debug\net10.0\AP22StringBirleştirme.dll
+C:\Users\efeer\Documents\C# Projeleri\Solution6\AP22StringBirleştirme\bin\Debug\net10.0\AP22StringBirleştirme.pdb
+C:\Users\efeer\Documents\C# Projeleri\Solution6\AP22StringBirleştirme\obj\Debug\net10.0\AP22StringBirleştirme.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\efeer\Documents\C# Projeleri\Solution6\AP22StringBirleştirme\obj\Debug\net10.0\AP22StringBirleştirme.AssemblyInfoInputs.cache
+C:\Users\efeer\Documents\C# Projeleri\Solution6\AP22StringBirleştirme\obj\Debug\net10.0\AP22StringBirleştirme.AssemblyInfo.cs
+C:\Users\efeer\Documents\C# Projeleri\Solution6\AP22StringBirleştirme\obj\Debug\net10.0\AP22StringBirleştirme.csproj.CoreCompileInputs.cache
+C:\Users\efeer\Documents\C# Projeleri\Solution6\AP22StringBirleştirme\obj\Debug\net10.0\AP22StringBirleştirme.dll
+C:\Users\efeer\Documents\C# Projeleri\Solution6\AP22StringBirleştirme\obj\Debug\net10.0\refint\AP22StringBirleştirme.dll
+C:\Users\efeer\Documents\C# Projeleri\Solution6\AP22StringBirleştirme\obj\Debug\net10.0\AP22StringBirleştirme.pdb
+C:\Users\efeer\Documents\C# Projeleri\Solution6\AP22StringBirleştirme\obj\Debug\net10.0\AP22StringBirleştirme.genruntimeconfig.cache
+C:\Users\efeer\Documents\C# Projeleri\Solution6\AP22StringBirleştirme\obj\Debug\net10.0\ref\AP22StringBirleştirme.dll

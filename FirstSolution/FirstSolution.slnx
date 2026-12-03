@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="AP1/AP1.csproj" />
+  <Project Path="AP2/AP2.csproj" />
+  <Project Path="AP3/AP3.csproj" />
+  <Project Path="AP4/AP4.csproj" />
+</Solution>

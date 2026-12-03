@@ -1,0 +1,14 @@
+C:\Users\efeer\Documents\C# Projeleri\Solution6\AP20\obj\Debug\net10.0\AP20String.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\efeer\Documents\C# Projeleri\Solution6\AP20\obj\Debug\net10.0\AP20String.AssemblyInfoInputs.cache
+C:\Users\efeer\Documents\C# Projeleri\Solution6\AP20\obj\Debug\net10.0\AP20String.AssemblyInfo.cs
+C:\Users\efeer\Documents\C# Projeleri\Solution6\AP20\obj\Debug\net10.0\AP20String.csproj.CoreCompileInputs.cache
+C:\Users\efeer\Documents\C# Projeleri\Solution6\AP20\bin\Debug\net10.0\AP20String.exe
+C:\Users\efeer\Documents\C# Projeleri\Solution6\AP20\bin\Debug\net10.0\AP20String.deps.json
+C:\Users\efeer\Documents\C# Projeleri\Solution6\AP20\bin\Debug\net10.0\AP20String.runtimeconfig.json
+C:\Users\efeer\Documents\C# Projeleri\Solution6\AP20\bin\Debug\net10.0\AP20String.dll
+C:\Users\efeer\Documents\C# Projeleri\Solution6\AP20\bin\Debug\net10.0\AP20String.pdb
+C:\Users\efeer\Documents\C# Projeleri\Solution6\AP20\obj\Debug\net10.0\AP20String.dll
+C:\Users\efeer\Documents\C# Projeleri\Solution6\AP20\obj\Debug\net10.0\refint\AP20String.dll
+C:\Users\efeer\Documents\C# Projeleri\Solution6\AP20\obj\Debug\net10.0\AP20String.pdb
+C:\Users\efeer\Documents\C# Projeleri\Solution6\AP20\obj\Debug\net10.0\AP20String.genruntimeconfig.cache
+C:\Users\efeer\Documents\C# Projeleri\Solution6\AP20\obj\Debug\net10.0\ref\AP20String.dll

@@ -1,0 +1,14 @@
+C:\Users\efeer\Documents\C# Projeleri\Solution03\AP11\bin\Debug\net10.0\AP11.exe
+C:\Users\efeer\Documents\C# Projeleri\Solution03\AP11\bin\Debug\net10.0\AP11.deps.json
+C:\Users\efeer\Documents\C# Projeleri\Solution03\AP11\bin\Debug\net10.0\AP11.runtimeconfig.json
+C:\Users\efeer\Documents\C# Projeleri\Solution03\AP11\bin\Debug\net10.0\AP11.dll
+C:\Users\efeer\Documents\C# Projeleri\Solution03\AP11\bin\Debug\net10.0\AP11.pdb
+C:\Users\efeer\Documents\C# Projeleri\Solution03\AP11\obj\Debug\net10.0\AP11.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\efeer\Documents\C# Projeleri\Solution03\AP11\obj\Debug\net10.0\AP11.AssemblyInfoInputs.cache
+C:\Users\efeer\Documents\C# Projeleri\Solution03\AP11\obj\Debug\net10.0\AP11.AssemblyInfo.cs
+C:\Users\efeer\Documents\C# Projeleri\Solution03\AP11\obj\Debug\net10.0\AP11.csproj.CoreCompileInputs.cache
+C:\Users\efeer\Documents\C# Projeleri\Solution03\AP11\obj\Debug\net10.0\AP11.dll
+C:\Users\efeer\Documents\C# Projeleri\Solution03\AP11\obj\Debug\net10.0\refint\AP11.dll
+C:\Users\efeer\Documents\C# Projeleri\Solution03\AP11\obj\Debug\net10.0\AP11.pdb
+C:\Users\efeer\Documents\C# Projeleri\Solution03\AP11\obj\Debug\net10.0\AP11.genruntimeconfig.cache
+C:\Users\efeer\Documents\C# Projeleri\Solution03\AP11\obj\Debug\net10.0\ref\AP11.dll

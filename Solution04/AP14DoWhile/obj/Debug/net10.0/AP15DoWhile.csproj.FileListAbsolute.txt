@@ -1,0 +1,14 @@
+C:\Users\efeer\Documents\C# Projeleri\Solution04\AP14DoWhile\bin\Debug\net10.0\AP15DoWhile.exe
+C:\Users\efeer\Documents\C# Projeleri\Solution04\AP14DoWhile\bin\Debug\net10.0\AP15DoWhile.deps.json
+C:\Users\efeer\Documents\C# Projeleri\Solution04\AP14DoWhile\bin\Debug\net10.0\AP15DoWhile.runtimeconfig.json
+C:\Users\efeer\Documents\C# Projeleri\Solution04\AP14DoWhile\bin\Debug\net10.0\AP15DoWhile.dll
+C:\Users\efeer\Documents\C# Projeleri\Solution04\AP14DoWhile\bin\Debug\net10.0\AP15DoWhile.pdb
+C:\Users\efeer\Documents\C# Projeleri\Solution04\AP14DoWhile\obj\Debug\net10.0\AP15DoWhile.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\efeer\Documents\C# Projeleri\Solution04\AP14DoWhile\obj\Debug\net10.0\AP15DoWhile.AssemblyInfoInputs.cache
+C:\Users\efeer\Documents\C# Projeleri\Solution04\AP14DoWhile\obj\Debug\net10.0\AP15DoWhile.AssemblyInfo.cs
+C:\Users\efeer\Documents\C# Projeleri\Solution04\AP14DoWhile\obj\Debug\net10.0\AP15DoWhile.csproj.CoreCompileInputs.cache
+C:\Users\efeer\Documents\C# Projeleri\Solution04\AP14DoWhile\obj\Debug\net10.0\AP15DoWhile.dll
+C:\Users\efeer\Documents\C# Projeleri\Solution04\AP14DoWhile\obj\Debug\net10.0\refint\AP15DoWhile.dll
+C:\Users\efeer\Documents\C# Projeleri\Solution04\AP14DoWhile\obj\Debug\net10.0\AP15DoWhile.pdb
+C:\Users\efeer\Documents\C# Projeleri\Solution04\AP14DoWhile\obj\Debug\net10.0\AP15DoWhile.genruntimeconfig.cache
+C:\Users\efeer\Documents\C# Projeleri\Solution04\AP14DoWhile\obj\Debug\net10.0\ref\AP15DoWhile.dll

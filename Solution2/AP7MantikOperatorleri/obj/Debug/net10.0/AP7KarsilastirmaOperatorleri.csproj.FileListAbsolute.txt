@@ -1,0 +1,14 @@
+C:\Users\efeer\Documents\C# Projeleri\Solution2\AP7MantikOperatorleri\bin\Debug\net10.0\AP7KarsilastirmaOperatorleri.exe
+C:\Users\efeer\Documents\C# Projeleri\Solution2\AP7MantikOperatorleri\bin\Debug\net10.0\AP7KarsilastirmaOperatorleri.deps.json
+C:\Users\efeer\Documents\C# Projeleri\Solution2\AP7MantikOperatorleri\bin\Debug\net10.0\AP7KarsilastirmaOperatorleri.runtimeconfig.json
+C:\Users\efeer\Documents\C# Projeleri\Solution2\AP7MantikOperatorleri\bin\Debug\net10.0\AP7KarsilastirmaOperatorleri.dll
+C:\Users\efeer\Documents\C# Projeleri\Solution2\AP7MantikOperatorleri\bin\Debug\net10.0\AP7KarsilastirmaOperatorleri.pdb
+C:\Users\efeer\Documents\C# Projeleri\Solution2\AP7MantikOperatorleri\obj\Debug\net10.0\AP7KarsilastirmaOperatorleri.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\efeer\Documents\C# Projeleri\Solution2\AP7MantikOperatorleri\obj\Debug\net10.0\AP7KarsilastirmaOperatorleri.AssemblyInfoInputs.cache
+C:\Users\efeer\Documents\C# Projeleri\Solution2\AP7MantikOperatorleri\obj\Debug\net10.0\AP7KarsilastirmaOperatorleri.AssemblyInfo.cs
+C:\Users\efeer\Documents\C# Projeleri\Solution2\AP7MantikOperatorleri\obj\Debug\net10.0\AP7KarsilastirmaOperatorleri.csproj.CoreCompileInputs.cache
+C:\Users\efeer\Documents\C# Projeleri\Solution2\AP7MantikOperatorleri\obj\Debug\net10.0\AP7KarsilastirmaOperatorleri.dll
+C:\Users\efeer\Documents\C# Projeleri\Solution2\AP7MantikOperatorleri\obj\Debug\net10.0\refint\AP7KarsilastirmaOperatorleri.dll
+C:\Users\efeer\Documents\C# Projeleri\Solution2\AP7MantikOperatorleri\obj\Debug\net10.0\AP7KarsilastirmaOperatorleri.pdb
+C:\Users\efeer\Documents\C# Projeleri\Solution2\AP7MantikOperatorleri\obj\Debug\net10.0\AP7KarsilastirmaOperatorleri.genruntimeconfig.cache
+C:\Users\efeer\Documents\C# Projeleri\Solution2\AP7MantikOperatorleri\obj\Debug\net10.0\ref\AP7KarsilastirmaOperatorleri.dll

@@ -1,0 +1,14 @@
+C:\Users\efeer\Documents\C# Projeleri\Solution04\AP12\bin\Debug\net10.0\AP12.exe
+C:\Users\efeer\Documents\C# Projeleri\Solution04\AP12\bin\Debug\net10.0\AP12.deps.json
+C:\Users\efeer\Documents\C# Projeleri\Solution04\AP12\bin\Debug\net10.0\AP12.runtimeconfig.json
+C:\Users\efeer\Documents\C# Projeleri\Solution04\AP12\bin\Debug\net10.0\AP12.dll
+C:\Users\efeer\Documents\C# Projeleri\Solution04\AP12\bin\Debug\net10.0\AP12.pdb
+C:\Users\efeer\Documents\C# Projeleri\Solution04\AP12\obj\Debug\net10.0\AP12.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\efeer\Documents\C# Projeleri\Solution04\AP12\obj\Debug\net10.0\AP12.AssemblyInfoInputs.cache
+C:\Users\efeer\Documents\C# Projeleri\Solution04\AP12\obj\Debug\net10.0\AP12.AssemblyInfo.cs
+C:\Users\efeer\Documents\C# Projeleri\Solution04\AP12\obj\Debug\net10.0\AP12.csproj.CoreCompileInputs.cache
+C:\Users\efeer\Documents\C# Projeleri\Solution04\AP12\obj\Debug\net10.0\AP12.dll
+C:\Users\efeer\Documents\C# Projeleri\Solution04\AP12\obj\Debug\net10.0\refint\AP12.dll
+C:\Users\efeer\Documents\C# Projeleri\Solution04\AP12\obj\Debug\net10.0\AP12.pdb
+C:\Users\efeer\Documents\C# Projeleri\Solution04\AP12\obj\Debug\net10.0\AP12.genruntimeconfig.cache
+C:\Users\efeer\Documents\C# Projeleri\Solution04\AP12\obj\Debug\net10.0\ref\AP12.dll

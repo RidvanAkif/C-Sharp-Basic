@@ -1,0 +1,14 @@
+C:\Users\efeer\Documents\C# Projeleri\Solution05\AP17Fonksiyonlar\bin\Debug\net10.0\AP17Fonksiyonlar.exe
+C:\Users\efeer\Documents\C# Projeleri\Solution05\AP17Fonksiyonlar\bin\Debug\net10.0\AP17Fonksiyonlar.deps.json
+C:\Users\efeer\Documents\C# Projeleri\Solution05\AP17Fonksiyonlar\bin\Debug\net10.0\AP17Fonksiyonlar.runtimeconfig.json
+C:\Users\efeer\Documents\C# Projeleri\Solution05\AP17Fonksiyonlar\bin\Debug\net10.0\AP17Fonksiyonlar.dll
+C:\Users\efeer\Documents\C# Projeleri\Solution05\AP17Fonksiyonlar\bin\Debug\net10.0\AP17Fonksiyonlar.pdb
+C:\Users\efeer\Documents\C# Projeleri\Solution05\AP17Fonksiyonlar\obj\Debug\net10.0\AP17Fonksiyonlar.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\efeer\Documents\C# Projeleri\Solution05\AP17Fonksiyonlar\obj\Debug\net10.0\AP17Fonksiyonlar.AssemblyInfoInputs.cache
+C:\Users\efeer\Documents\C# Projeleri\Solution05\AP17Fonksiyonlar\obj\Debug\net10.0\AP17Fonksiyonlar.AssemblyInfo.cs
+C:\Users\efeer\Documents\C# Projeleri\Solution05\AP17Fonksiyonlar\obj\Debug\net10.0\AP17Fonksiyonlar.csproj.CoreCompileInputs.cache
+C:\Users\efeer\Documents\C# Projeleri\Solution05\AP17Fonksiyonlar\obj\Debug\net10.0\AP17Fonksiyonlar.dll
+C:\Users\efeer\Documents\C# Projeleri\Solution05\AP17Fonksiyonlar\obj\Debug\net10.0\refint\AP17Fonksiyonlar.dll
+C:\Users\efeer\Documents\C# Projeleri\Solution05\AP17Fonksiyonlar\obj\Debug\net10.0\AP17Fonksiyonlar.pdb
+C:\Users\efeer\Documents\C# Projeleri\Solution05\AP17Fonksiyonlar\obj\Debug\net10.0\AP17Fonksiyonlar.genruntimeconfig.cache
+C:\Users\efeer\Documents\C# Projeleri\Solution05\AP17Fonksiyonlar\obj\Debug\net10.0\ref\AP17Fonksiyonlar.dll

@@ -1,0 +1,14 @@
+C:\Users\efeer\Documents\C# Projeleri\Solution05\AP18\bin\Debug\net10.0\AP18.exe
+C:\Users\efeer\Documents\C# Projeleri\Solution05\AP18\bin\Debug\net10.0\AP18.deps.json
+C:\Users\efeer\Documents\C# Projeleri\Solution05\AP18\bin\Debug\net10.0\AP18.runtimeconfig.json
+C:\Users\efeer\Documents\C# Projeleri\Solution05\AP18\bin\Debug\net10.0\AP18.dll
+C:\Users\efeer\Documents\C# Projeleri\Solution05\AP18\bin\Debug\net10.0\AP18.pdb
+C:\Users\efeer\Documents\C# Projeleri\Solution05\AP18\obj\Debug\net10.0\AP18.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\efeer\Documents\C# Projeleri\Solution05\AP18\obj\Debug\net10.0\AP18.AssemblyInfoInputs.cache
+C:\Users\efeer\Documents\C# Projeleri\Solution05\AP18\obj\Debug\net10.0\AP18.AssemblyInfo.cs
+C:\Users\efeer\Documents\C# Projeleri\Solution05\AP18\obj\Debug\net10.0\AP18.csproj.CoreCompileInputs.cache
+C:\Users\efeer\Documents\C# Projeleri\Solution05\AP18\obj\Debug\net10.0\AP18.dll
+C:\Users\efeer\Documents\C# Projeleri\Solution05\AP18\obj\Debug\net10.0\refint\AP18.dll
+C:\Users\efeer\Documents\C# Projeleri\Solution05\AP18\obj\Debug\net10.0\AP18.pdb
+C:\Users\efeer\Documents\C# Projeleri\Solution05\AP18\obj\Debug\net10.0\AP18.genruntimeconfig.cache
+C:\Users\efeer\Documents\C# Projeleri\Solution05\AP18\obj\Debug\net10.0\ref\AP18.dll

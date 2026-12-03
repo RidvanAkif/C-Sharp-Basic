@@ -1,0 +1,14 @@
+C:\Users\efeer\Documents\C# Projeleri\Solution7\AP25\bin\Debug\net10.0\AP25.exe
+C:\Users\efeer\Documents\C# Projeleri\Solution7\AP25\bin\Debug\net10.0\AP25.deps.json
+C:\Users\efeer\Documents\C# Projeleri\Solution7\AP25\bin\Debug\net10.0\AP25.runtimeconfig.json
+C:\Users\efeer\Documents\C# Projeleri\Solution7\AP25\bin\Debug\net10.0\AP25.dll
+C:\Users\efeer\Documents\C# Projeleri\Solution7\AP25\bin\Debug\net10.0\AP25.pdb
+C:\Users\efeer\Documents\C# Projeleri\Solution7\AP25\obj\Debug\net10.0\AP25.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\efeer\Documents\C# Projeleri\Solution7\AP25\obj\Debug\net10.0\AP25.AssemblyInfoInputs.cache
+C:\Users\efeer\Documents\C# Projeleri\Solution7\AP25\obj\Debug\net10.0\AP25.AssemblyInfo.cs
+C:\Users\efeer\Documents\C# Projeleri\Solution7\AP25\obj\Debug\net10.0\AP25.csproj.CoreCompileInputs.cache
+C:\Users\efeer\Documents\C# Projeleri\Solution7\AP25\obj\Debug\net10.0\AP25.dll
+C:\Users\efeer\Documents\C# Projeleri\Solution7\AP25\obj\Debug\net10.0\refint\AP25.dll
+C:\Users\efeer\Documents\C# Projeleri\Solution7\AP25\obj\Debug\net10.0\AP25.pdb
+C:\Users\efeer\Documents\C# Projeleri\Solution7\AP25\obj\Debug\net10.0\AP25.genruntimeconfig.cache
+C:\Users\efeer\Documents\C# Projeleri\Solution7\AP25\obj\Debug\net10.0\ref\AP25.dll

@@ -1,0 +1,14 @@
+C:\Users\efeer\Documents\C# Projeleri\Solution03\AP10\bin\Debug\net10.0\AP10.exe
+C:\Users\efeer\Documents\C# Projeleri\Solution03\AP10\bin\Debug\net10.0\AP10.deps.json
+C:\Users\efeer\Documents\C# Projeleri\Solution03\AP10\bin\Debug\net10.0\AP10.runtimeconfig.json
+C:\Users\efeer\Documents\C# Projeleri\Solution03\AP10\bin\Debug\net10.0\AP10.dll
+C:\Users\efeer\Documents\C# Projeleri\Solution03\AP10\bin\Debug\net10.0\AP10.pdb
+C:\Users\efeer\Documents\C# Projeleri\Solution03\AP10\obj\Debug\net10.0\AP10.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\efeer\Documents\C# Projeleri\Solution03\AP10\obj\Debug\net10.0\AP10.AssemblyInfoInputs.cache
+C:\Users\efeer\Documents\C# Projeleri\Solution03\AP10\obj\Debug\net10.0\AP10.AssemblyInfo.cs
+C:\Users\efeer\Documents\C# Projeleri\Solution03\AP10\obj\Debug\net10.0\AP10.csproj.CoreCompileInputs.cache
+C:\Users\efeer\Documents\C# Projeleri\Solution03\AP10\obj\Debug\net10.0\AP10.dll
+C:\Users\efeer\Documents\C# Projeleri\Solution03\AP10\obj\Debug\net10.0\refint\AP10.dll
+C:\Users\efeer\Documents\C# Projeleri\Solution03\AP10\obj\Debug\net10.0\AP10.pdb
+C:\Users\efeer\Documents\C# Projeleri\Solution03\AP10\obj\Debug\net10.0\AP10.genruntimeconfig.cache
+C:\Users\efeer\Documents\C# Projeleri\Solution03\AP10\obj\Debug\net10.0\ref\AP10.dll

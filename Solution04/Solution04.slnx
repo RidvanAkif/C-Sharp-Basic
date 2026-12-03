@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="../../../AP16/AP16.csproj" />
+  <Project Path="AP12/AP12.csproj" />
+  <Project Path="AP14/AP14.csproj" />
+  <Project Path="AP14DoWhile/AP15DoWhile.csproj" Id="96866f76-7b1d-41f2-a74f-38f438fdc686" />
+  <Project Path="APP13/AP13.csproj" Id="2c8c9135-2e5a-4eb2-aa4e-5d4fc9bdf1ab" />
+</Solution>

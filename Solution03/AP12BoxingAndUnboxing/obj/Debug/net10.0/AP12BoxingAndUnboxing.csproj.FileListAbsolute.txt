@@ -1,0 +1,14 @@
+C:\Users\efeer\Documents\C# Projeleri\Solution03\AP12BoxingAndUnboxing\bin\Debug\net10.0\AP12BoxingAndUnboxing.exe
+C:\Users\efeer\Documents\C# Projeleri\Solution03\AP12BoxingAndUnboxing\bin\Debug\net10.0\AP12BoxingAndUnboxing.deps.json
+C:\Users\efeer\Documents\C# Projeleri\Solution03\AP12BoxingAndUnboxing\bin\Debug\net10.0\AP12BoxingAndUnboxing.runtimeconfig.json
+C:\Users\efeer\Documents\C# Projeleri\Solution03\AP12BoxingAndUnboxing\bin\Debug\net10.0\AP12BoxingAndUnboxing.dll
+C:\Users\efeer\Documents\C# Projeleri\Solution03\AP12BoxingAndUnboxing\bin\Debug\net10.0\AP12BoxingAndUnboxing.pdb
+C:\Users\efeer\Documents\C# Projeleri\Solution03\AP12BoxingAndUnboxing\obj\Debug\net10.0\AP12BoxingAndUnboxing.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\efeer\Documents\C# Projeleri\Solution03\AP12BoxingAndUnboxing\obj\Debug\net10.0\AP12BoxingAndUnboxing.AssemblyInfoInputs.cache
+C:\Users\efeer\Documents\C# Projeleri\Solution03\AP12BoxingAndUnboxing\obj\Debug\net10.0\AP12BoxingAndUnboxing.AssemblyInfo.cs
+C:\Users\efeer\Documents\C# Projeleri\Solution03\AP12BoxingAndUnboxing\obj\Debug\net10.0\AP12BoxingAndUnboxing.csproj.CoreCompileInputs.cache
+C:\Users\efeer\Documents\C# Projeleri\Solution03\AP12BoxingAndUnboxing\obj\Debug\net10.0\AP12BoxingAndUnboxing.dll
+C:\Users\efeer\Documents\C# Projeleri\Solution03\AP12BoxingAndUnboxing\obj\Debug\net10.0\refint\AP12BoxingAndUnboxing.dll
+C:\Users\efeer\Documents\C# Projeleri\Solution03\AP12BoxingAndUnboxing\obj\Debug\net10.0\AP12BoxingAndUnboxing.pdb
+C:\Users\efeer\Documents\C# Projeleri\Solution03\AP12BoxingAndUnboxing\obj\Debug\net10.0\AP12BoxingAndUnboxing.genruntimeconfig.cache
+C:\Users\efeer\Documents\C# Projeleri\Solution03\AP12BoxingAndUnboxing\obj\Debug\net10.0\ref\AP12BoxingAndUnboxing.dll

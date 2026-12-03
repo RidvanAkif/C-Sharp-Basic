@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="AP5Degiskenler/AP5Degiskenler.csproj" />
+  <Project Path="AP6/AP6operatorler.csproj" />
+  <Project Path="AP7MantikOperatorleri/AP7KarsilastirmaOperatorleri.csproj" />
+  <Project Path="AP8/AP8.csproj" />
+</Solution>

@@ -1,0 +1,14 @@
+C:\Users\efeer\Documents\C# Projeleri\Solution04\APP13\obj\Debug\net10.0\AP13.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\efeer\Documents\C# Projeleri\Solution04\APP13\obj\Debug\net10.0\AP13.AssemblyInfoInputs.cache
+C:\Users\efeer\Documents\C# Projeleri\Solution04\APP13\obj\Debug\net10.0\AP13.AssemblyInfo.cs
+C:\Users\efeer\Documents\C# Projeleri\Solution04\APP13\obj\Debug\net10.0\AP13.csproj.CoreCompileInputs.cache
+C:\Users\efeer\Documents\C# Projeleri\Solution04\APP13\bin\Debug\net10.0\AP13.exe
+C:\Users\efeer\Documents\C# Projeleri\Solution04\APP13\bin\Debug\net10.0\AP13.deps.json
+C:\Users\efeer\Documents\C# Projeleri\Solution04\APP13\bin\Debug\net10.0\AP13.runtimeconfig.json
+C:\Users\efeer\Documents\C# Projeleri\Solution04\APP13\bin\Debug\net10.0\AP13.dll
+C:\Users\efeer\Documents\C# Projeleri\Solution04\APP13\bin\Debug\net10.0\AP13.pdb
+C:\Users\efeer\Documents\C# Projeleri\Solution04\APP13\obj\Debug\net10.0\AP13.dll
+C:\Users\efeer\Documents\C# Projeleri\Solution04\APP13\obj\Debug\net10.0\refint\AP13.dll
+C:\Users\efeer\Documents\C# Projeleri\Solution04\APP13\obj\Debug\net10.0\AP13.pdb
+C:\Users\efeer\Documents\C# Projeleri\Solution04\APP13\obj\Debug\net10.0\AP13.genruntimeconfig.cache
+C:\Users\efeer\Documents\C# Projeleri\Solution04\APP13\obj\Debug\net10.0\ref\AP13.dll

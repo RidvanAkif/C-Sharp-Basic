@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="AP20/AP20String.csproj" />
+  <Project Path="AP21/AP21(bunual).csproj" />
+  <Project Path="AP22StringBirleştirme/AP22StringBirleştirme.csproj" />
+  <Project Path="AP23/AP23.csproj" />
+  <Project Path="AP24Compare/AP24Compare.csproj" />
+</Solution>
